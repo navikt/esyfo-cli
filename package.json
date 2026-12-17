@@ -21,7 +21,7 @@
     "@types/inquirer-autocomplete-prompt": "^3.0.3",
     "@types/prompts": "^2.4.9",
     "@types/yargs": "^17.0.32",
-    "bun-types": "latest",
+    "bun-types": "^1.4.5",
     "husky": "^8.0.3",
     "lint-staged": "^15.2.0"
   },
