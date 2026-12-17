@@ -89,11 +89,11 @@ Den siste varianten inkluderer draft pull requests.
 
 <!-- COMPUTER SAYS DON'T TOUCH THIS START -->
 
-* `verifiser` - Verifiserer at repo har riktig innstillinger i GitHub
-* `prs` - Vis åpne pull requests på tvers av teamets repos
-* `sync-file` - Kopier filer på tvers av repos (oppretter branch, commit og PR)
-* `repos` - List alle ikke-arkiverte repos for team-esyfo
-* `clone-team-repos` - Klon alle repos eid av teamet til en lokal mappe
+- `verifiser` - Verifiserer at repo har riktig innstillinger i GitHub
+- `prs` - Vis åpne pull requests på tvers av teamets repos
+- `sync-file` - Kopier filer på tvers av repos (oppretter branch, commit og PR)
+- `repos` - List alle ikke-arkiverte repos for team-esyfo
+- `clone-team-repos` - Klon alle repos eid av teamet til en lokal mappe
 
 <!-- COMPUTER SAYS DON'T TOUCH THIS END -->
 

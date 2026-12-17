@@ -1,9 +1,9 @@
-import gradient from "gradient-string";
+import { pastel } from "gradient-string";
 
 import { log } from "../common/log";
 
 export async function printLogo() {
-  const esyfo = gradient.pastel.multiline(
+  const esyfo = pastel.multiline(
     [
       "                  __                  _ _ ",
       "  ___  ___ _   _ / _| ___         ___| (_)",
