@@ -16,24 +16,24 @@
   "devDependencies": {
     "@biomejs/biome": "^2.4.8",
     "@octokit/types": "^13.10.0",
+    "@types/gradient-string": "^1.1.5",
     "@types/inquirer": "^9.0.7",
     "@types/inquirer-autocomplete-prompt": "^3.0.3",
-    "bun-types": "latest"
+    "@types/prompts": "^2.4.9",
+    "@types/yargs": "^17.0.32",
+    "bun-types": "latest",
+    "husky": "^8.0.3",
+    "lint-staged": "^15.2.0"
   },
   "peerDependencies": {
     "typescript": "^5.0.0"
   },
   "dependencies": {
-    "@types/gradient-string": "^1.1.5",
-    "@types/prompts": "^2.4.9",
-    "@types/yargs": "^17.0.32",
     "chalk": "^5.3.0",
     "date-fns": "^3.2.0",
     "gradient-string": "^2.0.2",
-    "husky": "^8.0.3",
     "inquirer": "^9.2.12",
     "inquirer-autocomplete-prompt": "^3.0.1",
-    "lint-staged": "^15.2.0",
     "octokit": "^3.1.2",
     "prompts": "^2.4.2",
     "remeda": "^1.33.0",
