@@ -9,11 +9,7 @@ import {
 } from "./octokit.ts";
 
 export type RepoType =
-  | "backend"
-  | "frontend"
-  | "microfrontend"
-  | "monorepo"
-  | "other";
+  "backend" | "frontend" | "microfrontend" | "monorepo" | "other";
 
 export function extractTypeFromTopics(
   repo: BaseRepoNode<RepoWithBranchAndTopics>,

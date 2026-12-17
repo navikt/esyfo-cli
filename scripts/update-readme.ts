@@ -17,7 +17,7 @@ const readmeFile = Bun.file(path.join(process.cwd(), "README.md"));
 const originalFileContent = await readmeFile.text();
 const newContent = `<!-- COMPUTER SAYS DON'T TOUCH THIS START -->
 
-${availableCommands.map(([name, description]) => `* \`${name}\` - ${description}`).join("\n")}
+${availableCommands.map(([name, description]) => `- \`${name}\` - ${description}`).join("\n")}
 
 <!-- COMPUTER SAYS DON'T TOUCH THIS END -->`;
 

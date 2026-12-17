@@ -14,7 +14,7 @@
     "lint:fix": "biome check --write ."
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.4.8",
+    "@biomejs/biome": "^2.6.11",
     "@octokit/types": "^13.10.0",
     "@types/gradient-string": "^1.1.5",
     "@types/inquirer": "^9.0.7",
